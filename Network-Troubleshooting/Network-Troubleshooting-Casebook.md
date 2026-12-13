@@ -444,24 +444,3 @@ sudo cp ~/hosts-backup.txt /etc/hosts && sudo resolvectl flush-caches   # then C
 ## Repository structure
 
 ```text
-Network-Troubleshooting-Casebook/
-├── README.md                 ← this note
-├── screenshots/
-│   ├── tc1-wireshark-service-down.png
-│   ├── tc1-wireshark-fixed.png
-│   ├── tc2-wireshark-queries-not-leaving.png
-│   ├── tc3-wireshark-arp-no-reply.png
-│   └── tc4-dig-vs-getent.png
-├── scripts/
-│   └── printer.ps1
-└── fakesite/
-    └── index.html
-```
-
-Raw captures (`.pcapng`) and raw command outputs are kept **private**: they contain MAC addresses, public IPv6 addresses and ISP router addresses.
-
-## Publishing checklist
-- [x] Removed secrets and identifying details (MACs, public IPv6, ISP hops, usernames, hostnames, Wi-Fi name)
-- [x] Added a README and setup instructions
-- [x] Checked screenshots and logs (no MACs; terminal prompt usernames cropped/edited)
-- [x] Clearly labeled this as a lab project
