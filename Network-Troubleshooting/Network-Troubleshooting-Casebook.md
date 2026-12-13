@@ -441,6 +441,3 @@ sudo cp ~/hosts-backup.txt /etc/hosts && sudo resolvectl flush-caches   # then C
 ```
 </details>
 
-## Repository structure
-
-```text
